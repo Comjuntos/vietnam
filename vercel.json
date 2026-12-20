@@ -1,0 +1,15 @@
+{
+  "framework": null,
+  "buildCommand": "mkdir -p public && cp index.html demo.html portal-widget.js public/",
+  "outputDirectory": "public",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {"key":"X-Content-Type-Options","value":"nosniff"},
+        {"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"},
+        {"key":"Content-Security-Policy","value":"frame-ancestors 'self' https://vietnaminrio.com https://www.vietnaminrio.com"}
+      ]
+    }
+  ]
+}
